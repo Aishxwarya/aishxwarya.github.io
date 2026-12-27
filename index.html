@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rashing Dev — Apps &amp; Legal</title>
+  <meta name="description" content="Official apps and privacy policies by Rashing Dev." />
+  <link rel="canonical" href="https://aishxwarya.github.io/" />
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #080808;
+      --surface: #0f0f0f;
+      --border: #660000;
+      --accent: #a80000;
+      --text: #e5e5e5;
+      --muted: #9a9a9a;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f7f7;
+        --surface: #ffffff;
+        --border: #b8b8b8;
+        --accent: #8b0000;
+        --text: #161616;
+        --muted: #555555;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.9rem;
+      letter-spacing: 0.02em;
+      margin: 0 0 6px;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 32px;
+      font-size: 0.98rem;
+    }
+    .card {
+      display: block;
+      padding: 20px 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.15s ease;
+    }
+    .card:hover, .card:focus-visible {
+      border-color: var(--accent);
+      outline: none;
+    }
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 0 0 4px;
+    }
+    .card-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 10px;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer a { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Rashing Dev</h1>
+    <p class="subtitle">Official privacy policies and documentation for Rashing Dev Android apps.</p>
+
+    <a class="card" href="./screens/privacy.html">
+      <p class="card-title">Screens</p>
+      <p class="card-desc">Minimal, 100% offline Android screenshot gallery with on-device OCR search.</p>
+      <span class="card-link">Read Privacy Policy →</span>
+    </a>
+
+    <footer>
+      Support: <a href="mailto:rashingdev@gmail.com">rashingdev@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>

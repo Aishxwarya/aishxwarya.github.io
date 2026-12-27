@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Screens | Rashing Dev</title>
+  <meta name="description" content="Privacy Policy for Screens (com.rashingdev.screens), a 100% offline Android screenshot gallery developed by Rashing Dev." />
+  <link rel="canonical" href="https://aishxwarya.github.io/screens/privacy.html" />
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #080808;
+      --surface: #0f0f0f;
+      --border: #660000;
+      --accent: #a80000;
+      --text: #e5e5e5;
+      --muted: #9a9a9a;
+      --code-bg: #181818;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f7f7;
+        --surface: #ffffff;
+        --border: #cfcfcf;
+        --accent: #8b0000;
+        --text: #161616;
+        --muted: #525252;
+        --code-bg: #efefef;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .back:hover { color: var(--text); }
+    header {
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 12px;
+      letter-spacing: 0.01em;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .meta strong { color: var(--text); }
+    h2 {
+      font-size: 1.25rem;
+      margin: 34px 0 10px;
+      padding-left: 12px;
+      border-left: 3px solid var(--accent);
+    }
+    h3 {
+      font-size: 1.02rem;
+      margin: 20px 0 6px;
+    }
+    p, li {
+      color: var(--text);
+    }
+    ul, ol {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      background: var(--code-bg);
+      padding: 2px 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      border: 1px solid rgba(128, 128, 128, 0.25);
+    }
+    blockquote {
+      margin: 16px 0;
+      padding: 12px 16px;
+      background: var(--surface);
+      border-left: 3px solid var(--border);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../">← Rashing Dev</a>
+
+    <header>
+      <h1>Privacy Policy — Screens</h1>
+      <div class="meta">
+        <span><strong>Effective Date:</strong> December 27, 2026</span>
+        <span><strong>Developer:</strong> Rashing Dev</span>
+        <span><strong>App Name:</strong> Screens</span>
+        <span><strong>Package:</strong> <code>com.rashingdev.screens</code></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        <strong>Screens</strong> is a minimal, 100% offline Android screenshot gallery developed by
+        <strong>Rashing Dev</strong>. It displays screenshots stored locally on your device, runs
+        on-device optical character recognition (OCR) and perceptual hashing so you can search
+        screenshots by text, and lets you inspect file metadata, crop, share, and move screenshots
+        to Android Trash.
+      </p>
+      <ul>
+        <li><strong>No internet access:</strong> Screens does <strong>not</strong> request the <code>INTERNET</code> permission in its manifest and makes no network connections.</li>
+        <li><strong>No accounts:</strong> Screens requires no sign-in, registration, or user profile.</li>
+        <li><strong>No ads or analytics:</strong> Screens contains no advertising SDKs, analytics trackers, crash-reporting SDKs, or behavioral profiling tools.</li>
+        <li><strong>No data collection or sale:</strong> Rashing Dev does not collect, receive, transmit, store on external servers, or sell any personal data or screenshot content.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Permissions Used</h2>
+      <p>
+        Screens requests only the permissions required to read, index, and manage your local
+        screenshots and display indexing progress:
+      </p>
+      <ul>
+        <li><strong><code>READ_MEDIA_IMAGES</code> (Android 13 / API 33 and above):</strong> Used strictly on-device to read images inside your device's <code>Screenshots</code> folders via Android's <code>MediaStore</code> so they can be displayed, indexed for offline OCR search, cropped, shared, or moved to Trash.</li>
+        <li><strong><code>READ_EXTERNAL_STORAGE</code> (<code>maxSdkVersion="32"</code>, Android 12 / API 32 and below):</strong> Same purpose as <code>READ_MEDIA_IMAGES</code> on older Android versions.</li>
+        <li><strong><code>READ_MEDIA_VISUAL_USER_SELECTED</code> (runtime check on Android 14 / API 34 and above):</strong> Checked at runtime so users who choose <strong>"Select photos"</strong> (partial media access) can still use the gallery with the screenshots they select.</li>
+        <li><strong><code>POST_NOTIFICATIONS</code> (Android 13 / API 33 and above):</strong> Requested through an optional in-app explanation dialog to show an ongoing, silent, low-priority notification (<code>screens_indexing</code> channel) reporting local OCR and hashing progress while background indexing is running.</li>
+        <li><strong><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_DATA_SYNC</code>:</strong> Used by AndroidX WorkManager's <code>SystemForegroundService</code> (<code>foregroundServiceType="dataSync"</code>) so local screenshot discovery, perceptual hashing, and OCR indexing continue reliably for large screenshot libraries.</li>
+      </ul>
+
+      <h3>Permissions Explicitly Not Requested</h3>
+      <ul>
+        <li><strong><code>INTERNET</code></strong> is <strong>not</strong> declared in <code>AndroidManifest.xml</code>. Screens cannot send your screenshots, extracted text, or metadata over the internet.</li>
+      </ul>
+
+      <blockquote>
+        <strong>Scope of MediaStore Scanning:</strong> Screens queries <code>MediaStore.Images.Media.EXTERNAL_CONTENT_URI</code>
+        filtered strictly to <code>Screenshots</code> folders (<code>RELATIVE_PATH LIKE '%Screenshots%'</code> on Android 10+,
+        <code>DATA LIKE '%/Screenshots/%'</code> on Android 9 and below). It does not intentionally scan non-screenshot folders.
+      </blockquote>
+    </section>
+
+    <section>
+      <h2>3. On-Device Processing &amp; Third-Party Libraries</h2>
+      <p>All processing in Screens happens locally on your device:</p>
+      <ul>
+        <li><strong>Google ML Kit Latin Text Recognition (<code>com.google.mlkit:text-recognition:16.0.1</code>):</strong> Bundled directly inside the app and executed on-device in <code>ScreenshotIndexWorker</code> to extract Latin-script text from screenshots for offline search. Screens does <strong>not</strong> use cloud OCR APIs and holds no <code>INTERNET</code> permission.</li>
+        <li><strong>Room SQLite &amp; <code>@Fts4</code> (<code>screens.db</code>, version 1):</strong> Stores local screenshot metadata (<code>media_store_id</code>, <code>content_uri</code>, <code>display_name</code>, <code>relative_path</code>, <code>date_added_seconds</code>, <code>size_bytes</code>, <code>width</code>, <code>height</code>, <code>mime_type</code>), a 64-bit perceptual difference hash (<code>d_hash</code>), extracted OCR text (<code>extracted_text</code>), indexing/trash status flags, and an FTS4 full-text search index over filenames and extracted text.</li>
+        <li><strong>Coil (<code>io.coil-kt:coil-compose:2.7.0</code>):</strong> Renders and caches local image thumbnails in app memory (up to 20% of available memory) and in a private disk cache directory (<code>screens_thumbnails</code>, capped at 250 MB).</li>
+        <li><strong>WorkManager (<code>androidx.work:work-runtime-ktx:2.10.0</code>):</strong> Coordinates single-pass local background indexing (<code>ScreenshotIndexWorker</code>) in 50-item batches (up to 3 concurrent items, 8-minute time slices with continuation).</li>
+        <li><strong>Standard AndroidX / Kotlin Libraries:</strong> Jetpack Compose, Activity/Lifecycle Compose, Paging 3, and Kotlin Coroutines are used solely for local UI rendering, pagination, and background scheduling.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. User-Initiated Actions</h2>
+      <p>Screens only shares, creates copies of, or removes images when <strong>you</strong> explicitly initiate an action:</p>
+      <ul>
+        <li><strong>Sharing (Single &amp; Multi-Select):</strong> When you tap <strong>Share</strong> from the viewer or after selecting multiple screenshots in the gallery grid, Screens copies the chosen image(s) into a private temporary cache directory (<code>cacheDir/shared_images</code>) and generates temporary read-only URIs via Android's <code>FileProvider</code> (<code>com.rashingdev.screens.fileprovider</code>). Screens then opens the standard Android system share sheet (<code>ACTION_SEND</code> or <code>ACTION_SEND_MULTIPLE</code>) with <code>FLAG_GRANT_READ_URI_PERMISSION</code>. Only the destination app <strong>you</strong> choose receives the shared image(s). Cached share files older than <strong>1 hour</strong> are automatically pruned during subsequent share operations.</li>
+        <li><strong>Cropping:</strong> Performed locally on-device. You can choose:
+          <ul>
+            <li><strong>Save:</strong> Writes a new JPEG copy (quality 94, named <code>Screens_Crop_&lt;timestamp&gt;.jpg</code>) to <code>Pictures/Screenshots</code> via <code>MediaStore</code>.</li>
+            <li><strong>Share Crop:</strong> Writes the cropped JPEG to the private <code>shared_images</code> temporary cache (auto-pruned after 1 hour) and hands it off via <code>FileProvider</code> to the app you select in the Android share sheet.</li>
+          </ul>
+        </li>
+        <li><strong>Trash / Removal:</strong> When you tap <strong>Trash</strong>, Screens requests removal through Android's system confirmation dialog (<code>MediaStore.createTrashRequest()</code> on Android 11+). On Android 10 it uses <code>RecoverableSecurityException</code> confirmation when required, and on Android 7–9 (API 24–29) it falls back to <code>ContentResolver.delete()</code>.</li>
+      </ul>
+      <p>Once you share an image with another app, that app's own privacy policy governs how it handles the shared file.</p>
+    </section>
+
+    <section>
+      <h2>5. Data Storage, Security &amp; Backups</h2>
+      <p>All app data is stored exclusively in Android's sandboxed app-private storage on your device:</p>
+      <ul>
+        <li>Local Room SQLite database: <code>screens.db</code> (metadata, dHashes, OCR text, and <code>indexing_state</code>).</li>
+        <li>Private preferences: <code>screens_prefs</code> (stores only a single local boolean flag, <code>onboarded_permissions</code>, to avoid repeating the initial permission explanation dialogs).</li>
+        <li>Thumbnail disk cache: <code>screens_thumbnails</code> (app cache directory).</li>
+        <li>Temporary sharing cache: <code>shared_images</code> (app cache directory, pruned of files older than 1 hour).</li>
+      </ul>
+      <p>
+        <strong>Cloud backups disabled:</strong> <code>android:allowBackup="false"</code> is set in
+        <code>AndroidManifest.xml</code>, and <code>res/xml/data_extraction_rules.xml</code> explicitly
+        excludes <code>root</code>, <code>database</code>, <code>sharedpref</code>, <code>file</code>,
+        and <code>external</code> from <code>&lt;cloud-backup&gt;</code>. Screens does not upload backups
+        to Google Drive or any remote server.
+      </p>
+      <p>
+        <strong>Security:</strong> Because there are no developer servers, user accounts, or network
+        permissions, your screenshots and OCR text never leave your device through Screens. Other apps
+        cannot access Screens' private database or caches unless you explicitly share an image via the
+        Android share sheet.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Temporary share cache:</strong> Files written to <code>cacheDir/shared_images</code> are automatically deleted once they are older than 1 hour during later share operations.</li>
+        <li><strong>App database &amp; caches:</strong> <code>screens.db</code>, <code>screens_prefs</code>, and <code>screens_thumbnails</code> remain on your device until you clear app storage or uninstall the app.</li>
+      </ul>
+      <p><strong>How to delete all Screens app data:</strong></p>
+      <ol>
+        <li>Open <strong>Android Settings → Apps → Screens → Storage &amp; cache</strong>.</li>
+        <li>Tap <strong>Clear cache</strong> (removes <code>screens_thumbnails</code> and <code>shared_images</code>) and/or <strong>Clear storage</strong> (removes <code>screens.db</code>, OCR text, metadata, and preferences).</li>
+        <li>Alternatively, <strong>uninstall Screens</strong> to remove all app-private data and caches immediately.</li>
+      </ol>
+      <p>
+        <strong>Your original screenshots remain safe:</strong> Clearing Screens' data or uninstalling
+        Screens does <strong>not</strong> delete your original screenshot files from your device's
+        <code>Screenshots</code> folder.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Screens does not collect personal information from anyone, including children under the age of 13
+        (or the applicable age of digital consent in your jurisdiction). Because the app operates
+        completely offline without accounts, ads, analytics, or data transmission, it does not knowingly
+        gather data from children.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. International Privacy Rights (GDPR, UK GDPR, CCPA/CPRA, and Similar Laws)</h2>
+      <p>
+        Because <strong>Rashing Dev</strong> does not collect, process on external servers, sell, or share
+        any personal information, there is no personal data held by the developer to access, export,
+        correct, restrict, or delete. Under regulations such as the EU/UK GDPR and California CCPA/CPRA:
+      </p>
+      <ul>
+        <li><strong>No sale or sharing of personal information</strong> occurs (as defined under CCPA/CPRA).</li>
+        <li><strong>Direct local control:</strong> You may access or delete all data generated by Screens at any time directly on your device using Android's app storage controls or by uninstalling the app (see Section 6).</li>
+        <li>If you still have questions or wish to submit a privacy inquiry, contact us using the details in Section 10.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>9. Changes to This Privacy Policy</h2>
+      <p>
+        If future updates to Screens change how the app handles data, permissions, or third-party SDKs,
+        we will update this Privacy Policy, revise the <strong>Effective Date</strong> at the top of this
+        page, and update our Google Play Data Safety disclosures accordingly before releasing the change.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Contact Information</h2>
+      <p>If you have any questions or concerns about this Privacy Policy or Screens, please contact:</p>
+      <ul>
+        <li><strong>Developer:</strong> Rashing Dev</li>
+        <li><strong>Email:</strong> <a href="mailto:rashingdev@gmail.com">rashingdev@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      © 2026 Rashing Dev · Screens (<code>com.rashingdev.screens</code>)
+    </footer>
+  </main>
+</body>
+</html>
